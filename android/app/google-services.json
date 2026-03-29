@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "991491204506",
+    "project_id": "aduuapp-1bdeb",
+    "storage_bucket": "aduuapp-1bdeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:991491204506:android:b0f1571948db7c157fc623",
+        "android_client_info": {
+          "package_name": "com.example.aduu_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "991491204506-e81f49rboluqqrm4tass18oknkmvm0at.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aduu_app",
+            "certificate_hash": "ea743389b7250a925a845574a2d198a4f0a3de75"
+          }
+        },
+        {
+          "client_id": "991491204506-e1ka3r8ac9ak34n474ra3d09jm0t9vb4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpYimOoskwqxQ5RN_Sr4fB5OV_UFIkQ1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "991491204506-e1ka3r8ac9ak34n474ra3d09jm0t9vb4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
